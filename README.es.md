@@ -25,9 +25,9 @@ Aplicación móvil orientada a la predicción de condiciones climáticas futuras
 ## Screenshots
 
 | **Pronostico Horas** | **Google Maps** |
-|:-------------------:|:--------------------------:|:----------------:|
+|:-------------------:|:--------------------------:|
 | ![Pronostico Horas](./screenshots/space25-ui1.png) | ![Google Maps](./screenshots/space25-ui2.png) |
 
 | **Formulario Pronosticos** | **Resultado Pronosticos** |
-|:-------------------:|:--------------------------:|:----------------:|
+|:-------------------:|:--------------------------:|
 | ![Formulario Pronosticos](./screenshots/space25-ui3.png) | ![Resultado Pronosticos](./screenshots/space25-ui4.png) |
